@@ -1,0 +1,22 @@
+{
+  "statistics": [
+    {
+      "id": "1",
+      "red": 0,
+      "yellow": 0,
+      "draw": 0
+    }
+  ],
+  "games": [
+    
+  ],
+  "simulation": [
+    {
+      "id": "1",
+      "startPlayer": true,
+      "plays": [
+
+      ]
+    }
+  ]
+}
